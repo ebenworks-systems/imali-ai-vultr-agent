@@ -103,3 +103,7 @@ Everything in this repository was written during the event, except the Imali AI 
 ## Licence
 
 The code is under the MIT License, in [LICENSE](LICENSE). Imali AI is built by Ebenworks.
+
+## Contact
+
+Website: https://imaliai.co.za. Support: support@imaliai.co.za. Security reports: security@imaliai.co.za.
